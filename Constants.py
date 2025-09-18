@@ -1,0 +1,1 @@
+CLASSNAMES = ["Bard", "Cleric", "Druid", "Paladin", "Ranger", "Sorcerer", "Warlock", "Wizard", "Artificer"]
